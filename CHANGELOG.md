@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-03)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`80ad7f4`](https://github.com/stdlib-js/stdlib/commit/80ad7f42348063b00382ebe0557d2c95584116bf) - **refactor:** use `constants/float64/nan` in `stats/base/dists/discrete-uniform/pmf` [(#17065)](https://github.com/stdlib-js/stdlib/pull/17065) _(by Razeen Shaheed)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`4cdef2a`](https://github.com/stdlib-js/stdlib/commit/4cdef2a60c3c1d48af7679535bfbdbbdb2af473a) - **test:** migrate `stats/base/dists/discrete-uniform/pmf` to ULP-based assertions [(#16047)](https://github.com/stdlib-js/stdlib/pull/16047) _(by Athan Reines)_
 -   [`63f5705`](https://github.com/stdlib-js/stdlib/commit/63f57057daef3619f73ca34773de66111ba61571) - **docs:** fix C example in `stats/base/dists/discrete-uniform/pmf` [(#11052)](https://github.com/stdlib-js/stdlib/pull/11052) _(by Om-A-osc)_
@@ -27,11 +28,12 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Om-A-osc
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
